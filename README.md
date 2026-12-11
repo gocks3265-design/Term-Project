@@ -81,7 +81,7 @@ py -3.12 .\src\loop_editor.py --track .\data\chopin.flac 9 8 --track .\data\sous
 
 ## GitHub 저장소
 
-`제출 전에 본인 GitHub 저장소 URL로 교체`
+https://github.com/gocks3265-design/Term-Project
 
 ## 참고 출처와 음원
 
