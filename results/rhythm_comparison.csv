@@ -1,0 +1,5 @@
+track,cut,end_seconds,reference_gap_ms,seam_gap_ms,rhythm_error_percent
+"Chopin_-_Impromptu_No._4_in_C-sharp_minor,_Op._66_'Fantaisie-Impromptu'_(Frank_Levy).flac",fixed,17.0,180.0,100.0,44.444
+"Chopin_-_Impromptu_No._4_in_C-sharp_minor,_Op._66_'Fantaisie-Impromptu'_(Frank_Levy).flac",auto,16.46,180.0,180.0,0.0
+Sousa's__The_Stars_and_Stripes_Forever__-_United_States_Marine_Band_(2017).ogg,fixed,12.0,120.0,200.0,66.667
+Sousa's__The_Stars_and_Stripes_Forever__-_United_States_Marine_Band_(2017).ogg,auto,11.35,120.0,150.0,25.0
